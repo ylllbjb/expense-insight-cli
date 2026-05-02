@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "expense-insight-cli"
+version = "0.1.0"
+description = "A standard-library CLI for personal expense summaries and budget alerts."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+expense-insight = "expense_insight_cli.analyzer:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
